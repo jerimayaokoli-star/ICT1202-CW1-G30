@@ -1,0 +1,35 @@
+ICT 1202 – PROGRAMMING FUNDAMENTALS
+COURSEWORK ONE: DECISION PROBLEMS
+
+Project: Event and Venue Hire System
+Case: 35
+Version: E – Photography and Video Package Pricing
+Group: G30 – Day Cohort
+Programming Language: C
+
+PROJECT DESCRIPTION
+
+This project develops an Event and Venue Hire System that calculates charges for photography, video, or combined coverage based on the number of hours selected.
+
+PROGRAM FEATURES
+
+1. Customer name input.
+2. Coverage type selection.
+3. Hours validation.
+4. Package price calculation.
+5. Fixed editing fee calculation.
+6. Payment slip generation.
+7. Error messages for invalid inputs.
+
+COMPILATION
+
+gcc src/event_venue_hire.c -o event_venue_hire
+
+RUNNING
+
+./event_venue_hire
+
+FINAL TAG: cw1-final
+
+Repository link: [Insert repository link]
+Final commit ID: [Insert after final tagging]
