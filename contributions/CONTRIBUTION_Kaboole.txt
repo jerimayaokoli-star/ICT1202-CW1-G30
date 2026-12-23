@@ -1,0 +1,14 @@
+Name: KABOOLE ADRIAN ELISHA
+Reg. number: VU-BCD-2607-0073-DAY
+Role: Coder
+What I produced:
+ - Fixed src/cw1_g30.c to ask for coverage type first, then hours, in the order on the test-data sheet
+ - Simplified input checking to scanf and removed the customer name input
+ - Added three extensions: booking reference, 50% deposit and balance, and a delivery note by coverage type
+ - Tested all test rows 0 to 9 against the expected totals and rejection messages
+My main commits (short commit IDs):
+ 575cced Rename source file to cw1_g30.c
+ 417e95e Remove customer name input so coverage type is asked first
+ 04e3842 Simplify input to scanf
+ 4ea4801 Remove unused headers, keep only stdio.h
+ 4a6db7d Add booking reference deposit and delivery extensions
