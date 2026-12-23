@@ -16,42 +16,7 @@
 #define BOTH_7_12 2400000
 #define EDITING_FEE 150000
 
-int readWholeNumber(const char prompt[], int *value) {
-    char line[100], *end, *start;
-    long number;
 
-    printf("%s", prompt);
-
-    if (fgets(line, sizeof line, stdin) == NULL)
-        return 0;
-
-    if (strchr(line, '\n') == NULL && !feof(stdin)) {
-        int ch;
-        while ((ch = getchar()) != '\n' && ch != EOF) {}
-        return 0;
-    }
-
-    start = line;
-    while (isspace((unsigned char)*start))
-        start++;
-
-    if (*start == '\0')
-        return 0;
-
-    number = strtol(start, &end, 10);
-
-    if (start == end)
-        return 0;
-
-    while (isspace((unsigned char)*end))
-        end++;
-
-    if (*end != '\0' || number < INT_MIN || number > INT_MAX)
-        return 0;
-
-    *value = (int)number;
-    return 1;
-}
 
 int main(void) {
     int coverageType, hours, packagePrice = 0, totalCost;
@@ -69,7 +34,8 @@ int main(void) {
     printf("2. Video\n");
     printf("3. Photography and Video\n");
 
-    if (!readWholeNumber("\nEnter coverage type (1-3): ", &coverageType)) {
+        printf("\nEnter coverage type (1-3): ");
+    if (scanf("%d", &coverageType) != 1) {
         printf("Invalid coverage type. Please enter a whole number: 1, 2 or 3.\n");
         return 1;
     }
@@ -79,8 +45,9 @@ int main(void) {
         return 1;
     }
 
-    if (!readWholeNumber("Enter number of coverage hours (1-12): ", &hours)) {
-        printf("Invalid hours. Please enter a whole number from 1 to 12.\n");
+        printf("Enter hours of coverage (1-12): ");
+    if (scanf("%d", &hours) != 1) {
+        printf("Invalid hours of coverage. Please enter a whole number from 1 to 12.\n");
         return 1;
     }
 
