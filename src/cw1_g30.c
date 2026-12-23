@@ -93,7 +93,16 @@ int main(void) {
     printf("------------------------------------------\n");
     printf("TOTAL PAYABLE  : UGX %d\n", totalCost);
     printf("==========================================\n");
-
+    printf("Booking ref    : G30-%d%d\n", coverageType, hours);
+    printf("Deposit (50%%)  : UGX %d\n", totalCost / 2);
+    printf("Balance        : UGX %d\n", totalCost - totalCost / 2);
+    if (coverageType == 1) {
+        printf("Delivery       : Edited photos in 3 days\n");
+    } else if (coverageType == 2) {
+        printf("Delivery       : Edited video in 5 days\n");
+    } else {
+        printf("Delivery       : Photos and video in 7 days\n");
+    }
         printf("Thank you. Your booking details have been recorded.\n");
 
     return 0;
