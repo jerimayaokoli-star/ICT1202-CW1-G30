@@ -55,33 +55,14 @@ int readWholeNumber(const char prompt[], int *value) {
 
 int main(void) {
     int coverageType, hours, packagePrice = 0, totalCost;
-    char customerName[60];
+  
 
     printf("============================================\n");
     printf("        EVENT AND VENUE HIRE SYSTEM\n");
     printf("              GROUP G30\n");
     printf("============================================\n");
 
-    printf("Enter customer's name: ");
 
-    if (fgets(customerName, sizeof customerName, stdin) == NULL) {
-        printf("Invalid customer name. Please try again.\n");
-        return 1;
-    }
-
-    if (strchr(customerName, '\n') == NULL && !feof(stdin)) {
-        int ch;
-        while ((ch = getchar()) != '\n' && ch != EOF) {}
-        printf("Customer name is too long.\n");
-        return 1;
-    }
-
-    customerName[strcspn(customerName, "\n")] = '\0';
-
-    if (customerName[0] == '\0') {
-        printf("Customer name cannot be empty.\n");
-        return 1;
-    }
 
     printf("\nCOVERAGE OPTIONS\n");
     printf("1. Photography\n");
@@ -131,7 +112,7 @@ int main(void) {
     totalCost = packagePrice + EDITING_FEE;
 
     printf("\n============== PAYMENT SLIP ==============\n");
-    printf("Customer name : %s\n", customerName);
+   
 
     switch (coverageType) {
         case 1:
@@ -152,8 +133,7 @@ int main(void) {
     printf("TOTAL PAYABLE  : UGX %d\n", totalCost);
     printf("==========================================\n");
 
-    printf("Thank you, %s. Your booking details have been recorded.\n",
-           customerName);
+        printf("Thank you. Your booking details have been recorded.\n");
 
     return 0;
 }
