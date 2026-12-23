@@ -1,10 +1,4 @@
-
 #include <stdio.h>
-#include <stdlib.h>
-#include <string.h>
-#include <ctype.h>
-#include <limits.h>
-
 #define PHOTO_1_3 400000
 #define VIDEO_1_3 600000
 #define BOTH_1_3 900000
