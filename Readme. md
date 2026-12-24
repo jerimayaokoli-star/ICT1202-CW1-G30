@@ -1,0 +1,56 @@
+
+# ICT1202 – Programming Fundamentals
+## Coursework One: Event and Venue Hire
+
+### Group Details
+- University: Victoria University
+- Course Unit: ICT1202 – Programming Fundamentals
+- Coursework: Coursework One
+- Case Study: Case 35 – Event and Venue Hire
+- Version: E
+- Group: G30
+
+### 1. Project Overview
+This project involves developing a C programming solution for an Event and Venue Hire system. The system is designed to support the management of event and venue hire activities according to the coursework requirements.
+
+### 2. Project Objectives
+- Develop a working C program.
+- Apply programming fundamentals to solve the given problem.
+- Use pseudocode and flowcharts to represent the program logic.
+- Test the program using appropriate test cases.
+- Demonstrate teamwork through individual contributions.
+
+### 3. Project Structure
+The repository contains the following project materials:
+
+- `src/` – Contains the C source code.
+- `design/` – Contains the flowchart and pseudocode.
+- `tests/` – Contains test cases and testing evidence.
+- `contributions/` – Contains individual contribution statements.
+- `DESIGN_DECISIONS.txt` – Records the group's design decisions.
+- `README.md` – Provides information about the project.
+
+### 4. Programming Language
+The project is implemented using the C programming language.
+
+### 5. How to Compile and Run
+1. Open the project folder in a terminal.
+2. Compile the C source file using:
+
+   gcc src/event_venue_hire.c -o event_venue_hire
+
+3. Run the program using:
+
+   ./event_venue_hire
+
+### 6. Testing
+The program is tested using appropriate test cases to check its functionality, accuracy and handling of different inputs. Testing evidence is maintained in the tests folder.
+
+### 7. Teamwork and Contributions
+The project is a group effort involving twelve members. Individual contributions are documented in the contributions folder, while the GitHub repository records the development history.
+
+### 8. Conclusion
+This project demonstrates the application of programming fundamentals in developing an Event and Venue Hire system. It also demonstrates problem-solving, program design, testing and collaborative software development.
+
+**Group G30 – Victoria University**
+ 
