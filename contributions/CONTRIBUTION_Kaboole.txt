@@ -12,3 +12,8 @@ My main commits (short commit IDs):
  04e3842 Simplify input to scanf
  4ea4801 Remove unused headers, keep only stdio.h
  4a6db7d Add booking reference deposit and delivery extensions
+Personal test row: 3 (coverage 3, hours 6, total UGX 1650000, tests/row3_Kaboole.png)
+47d2231 Fix input order and add test screenshots rows 0-9
+912f8cd Remove duplicate incorrect README files
+f02d7ef Correct Mohammed Kasumba registration number
+
