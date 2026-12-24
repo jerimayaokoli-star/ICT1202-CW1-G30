@@ -38,4 +38,4 @@ Group members:
 9. Samba Nicholas - VU-BSF-2607-2149-DAY - Role: TBC
 10. Adrian Kaboole Elisha - VU-BCD-2607-0073-DAY - Role: Coder
 11. Nyakwera Treasure - VU-BCD-2607-1249-DAY - Role: TBC
-12. Mohammed Kasumba - VU-BBC-2607-1249-DAY - Role: TBC
+12. Mohammed Kasumba - VU-BBC-2607-4001-DAY - Role: TBC
