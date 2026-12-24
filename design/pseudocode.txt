@@ -2,58 +2,43 @@ PSEUDOCODE - ICT1202 CW1 Group 30 Day
 Case 35 Version E: Event and Venue Hire
 
 IPO TABLE
-Input: coverage type, hours, weekend, editing
-Processing: choose hourly rate, calculate hourly charge,
-  add 25% weekend charge if weekend, add editing fee if editing,
+Input: coverage type, hours of coverage
+Processing: validate inputs, select package price by
+  coverage type and hours band, add editing fee,
   calculate deposit and balance
-Output: booking reference, total, deposit, balance, delivery note
+Output: booking reference, package price, editing fee, total,
+  deposit, balance, delivery note
   OR error message if input is invalid
 
 START
   DISPLAY "Enter coverage type (1=Photography, 2=Video, 3=Both):"
   INPUT coverage
-  DISPLAY "Enter hours (1-12):"
+  DISPLAY "Enter hours of coverage (1-12):"
   INPUT hours
-  DISPLAY "Weekend? (1=Yes, 0=No):"
-  INPUT weekend
-  DISPLAY "Editing? (1=Yes, 0=No):"
-  INPUT editing
 
   IF coverage is not 1, 2 or 3 THEN
-    DISPLAY "Error: Invalid coverage type"
+    DISPLAY "Error: Coverage type must be 1, 2 or 3"
     STOP
   ENDIF
   IF hours < 1 OR hours > 12 THEN
     DISPLAY "Error: Hours must be between 1 and 12"
     STOP
   ENDIF
-  IF weekend is not 0 or 1 THEN
-    DISPLAY "Error: Weekend must be 0 or 1"
-    STOP
-  ENDIF
-  IF editing is not 0 or 1 THEN
-    DISPLAY "Error: Editing must be 0 or 1"
-    STOP
+
+  IF hours <= 3 THEN
+    package = 400000 / 600000 / 900000 by coverage
+  ELSE IF hours <= 6 THEN
+    package = 700000 / 1000000 / 1500000 by coverage
+  ELSE
+    package = 1100000 / 1600000 / 2400000 by coverage
   ENDIF
 
-  IF coverage = 1 THEN rate = 150000
-  ELSE IF coverage = 2 THEN rate = 200000
-  ELSE rate = 300000
-  ENDIF
-
-  charge = rate * hours
-  IF weekend = 1 THEN
-    charge = charge + (charge * 0.25)
-  ENDIF
-  total = charge
-  IF editing = 1 THEN
-    total = total + 120000
-  ENDIF
-
+  editingFee = 150000
+  total = package + editingFee
   deposit = total / 2
   balance = total - deposit
 
   DISPLAY booking reference
-  DISPLAY total, deposit, balance
+  DISPLAY package, editingFee, total, deposit, balance
   DISPLAY delivery note for coverage type
 STOP

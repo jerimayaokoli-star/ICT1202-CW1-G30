@@ -6,13 +6,16 @@ ICT1202 Coursework 1 - Group 30 Day
 Case 35 Version E: Event and Venue Hire
 
 Program description:
-The program asks for coverage type (1=Photography, 2=Video, 3=Both),
-hours, weekend (1=Yes, 0=No), and editing (1=Yes, 0=No).
-Photography is UGX 150,000 per hour, Video is UGX 200,000 per hour,
-Both is UGX 300,000 per hour. Weekend adds 25% to the hourly charge.
-Editing adds a flat UGX 120,000.
-Invalid coverage, hours outside 1-12, or weekend/editing not 0 or 1
-is rejected with an error message and no total.
+The program asks for coverage type (1=Photography, 2=Video,
+3=Photography and Video), then hours of coverage (1-12).
+Package price by hours band:
+1-3 hours: Photo UGX 400,000, Video UGX 600,000, Both UGX 900,000
+4-6 hours: Photo UGX 700,000, Video UGX 1,000,000, Both UGX 1,500,000
+7-12 hours: Photo UGX 1,100,000, Video UGX 1,600,000, Both UGX 2,400,000
+Editing fee UGX 150,000 is added to every booking.
+Total = package price + editing fee.
+Invalid coverage type or hours outside 1-12 is rejected
+with an error message and no total.
 
 Extensions:
 1. Booking reference printed on the receipt.
