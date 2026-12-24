@@ -28,14 +28,14 @@ cw1_g30
 
 Group members:
 1. Ninsiima Angella Bulemu - VU-BSF-2607-0578-DAY - Role: Leader
-2. Lubuuka Najjibu - VU-BCD-2607-2647-DAY - Role: TBC
-3. Nambalirwa Sharifah - VU-BCD-2607-4937-DAY - Role: TBC
-4. Ambasize Shibah - VU-BBC-2607-2620-DAY - Role: TBC
-5. Ariho Jordan - VU-BCD-2607-0839-DAY - Role: TBC
-6. Ahirirwe Silvano - VU-BSF-2607-1385-DAY - Role: TBC
-7. Agaba Lawrence - VU-DIT-2607-2654-DAY - Role: TBC
-8. Yiga Hassan - VU-BBC-2607-4931-DAY - Role: TBC
-9. Samba Nicholas - VU-BSF-2607-2149-DAY - Role: TBC
+2. Lubuuka Najjibu - VU-BCD-2607-2647-DAY - Role: Tester (row 0)
+3. Nambalirwa Sharifah - VU-BCD-2607-4937-DAY - Role: Tester (row 1)
+4. Ambasize Shibah - VU-BBC-2607-2620-DAY - Role: Designer - pseudocode (row 2)
+5. Ariho Jordan - VU-BCD-2607-0839-DAY - Role: Designer - flowchart (row 4)
+6. Ahirirwe Silvano - VU-BSF-2607-1385-DAY - Role: Documentation (row 5)
+7. Agaba Lawrence - VU-DIT-2607-2654-DAY - Role: Reviewer (row 6)
+8. Yiga Hassan - VU-BBC-2607-4931-DAY - Role: Tester (row 7)
+9. Samba Nicholas - VU-BSF-2607-2149-DAY - Role: Reviewer (row 8)
 10. Adrian Kaboole Elisha - VU-BCD-2607-0073-DAY - Role: Coder
-11. Nyakwera Treasure - VU-BCD-2607-1249-DAY - Role: TBC
-12. Mohammed Kasumba - VU-BBC-2607-4001-DAY - Role: TBC
+11. Nyakwera Treasure - VU-BCD-2607-1249-DAY - Role: Documentation (row 9)
+12. Mohammed Kasumba - VU-BBC-2607-4001-DAY - Role: Repository checker (verify row 3)
