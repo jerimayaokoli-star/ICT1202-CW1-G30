@@ -34,18 +34,18 @@ int main(void) {
         return 1;
     }
 
-    if (coverageType < 1 || coverageType > 3) {
-        printf("Coverage type must be 1, 2 or 3.\n");
-        return 1;
-    }
-
+  
         printf("Enter hours of coverage (1-12): ");
     if (scanf("%d", &hours) != 1) {
         printf("Invalid hours of coverage. Please enter a whole number from 1 to 12.\n");
         return 1;
     }
 
-    if (hours < 1 || hours > 12) {
+      if (coverageType < 1 || coverageType > 3) {
+        printf("Coverage type must be 1, 2 or 3.\n");
+        return 1;
+    }
+if (hours < 1 || hours > 12) {
         printf("Hours of coverage must be a whole number from 1 to 12.\n");
         return 1;
     }
