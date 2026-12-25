@@ -1,0 +1,12 @@
+CONTRIBUTION -Nambalirwa.txt
+contribution: case 35 Event and Venue hire
+Name: Nambalirwa sharifah
+Registration : VU-BCD-2607-4937 
+Github: shifahbasha
+Role: tester
+What i did ;Tested personal test row 1 and checked the total against the pricing table
+Test row: Row 1,coverage 2(video)
+hours 3
+Expected total : UGX 750,000
+Actualtotal: 750,000
+Result: pass
