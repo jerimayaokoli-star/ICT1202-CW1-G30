@@ -1,6 +1,7 @@
 Name: KABOOLE ADRIAN ELISHA
 Reg. number: VU-BCD-2607-0073-DAY
 Role: Coder
+GitHub: mmitnic6 (registered account). My earlier commits are under akearrdee-dot, both accounts belong to me, KABOOLE ADRIAN ELISHA, VU-BCD-2607-0073-DAY.
 What I produced:
  - Fixed src/cw1_g30.c to ask for coverage type first, then hours, in the order on the test-data sheet
  - Simplified input checking to scanf and removed the customer name input
