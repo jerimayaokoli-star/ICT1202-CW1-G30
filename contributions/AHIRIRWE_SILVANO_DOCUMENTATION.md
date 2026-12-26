@@ -2,7 +2,8 @@
 
 ## PROJECT DOCUMENTATION
 
-Name: Ahirirwe Silvano  
+Name: Ahirirwe Silvano 
+Registration Number: VU-BSF-2607-1385-DAY
 University: Victoria University  
 Module: ICT1202 Programming Fundamentals  
 Group: 30  
@@ -243,3 +244,47 @@ members.
 Prepared by: Ahirirwe Silvano
 
 Group 30 - Documenter
+
+
+## 17. Compulsory Coursework Test - Row 5
+
+As part of my assigned responsibility in Group 30, I independently tested Row 5 of the compulsory coursework test data using Code::Blocks on 26 December 2026.
+
+### Test Inputs
+
+- Coverage type: 1 (Photography)
+- Coverage hours: 12
+
+### Expected and Actual Results
+
+| Description | Expected Result | Actual Result | Status |
+|---|---|---|---|
+| Coverage | Photography | Photography | PASS |
+| Hours | 12 | 12 | PASS |
+| Package price | UGX 1,100,000 | UGX 1,100,000 | PASS |
+| Editing fee | UGX 150,000 | UGX 150,000 | PASS |
+| Total payable | UGX 1,250,000 | UGX 1,250,000 | PASS |
+| Deposit (50%) | UGX 625,000 | UGX 625,000 | PASS |
+| Balance | UGX 625,000 | UGX 625,000 | PASS |
+| Booking reference | G30-112 | G30-112 | PASS |
+| Delivery period | 3 days | 3 days | PASS |
+
+**Overall Test Result: PASS**
+
+The program successfully generated the expected payment slip and terminated without an execution error.
+
+### Screenshot Evidence
+
+![Independent Row 5 testing by Ahirirwe Silvano](../tests/row5_Ahirirwe_Silvano.png)
+
+Evidence commit: `921838c`
+
+### Personal Verification
+
+I independently ran the program, verified the calculations, captured the output and uploaded my testing evidence to the group GitHub repository using my personal GitHub account.
+
+This compulsory test is recorded separately from my 22 earlier additional tests. It does not establish whether the two previously reported input validation errors have been corrected.
+
+Tested and documented by: Ahirirwe Silvano
+
+Role: Documenter - Group 30
