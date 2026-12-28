@@ -1,0 +1,31 @@
+ICT1202-PROGRAMMING FUNAMENTALS
+INDIVIDUAL CONTRIBUTION STATEMENT
+Coursework: One
+Group:G30
+Case Study:Case 35 - Eventt and Venue Hire 
+Version:E
+Name: Agaba Lawrence
+Registration number:VU-DIT-2607-2654-DAY
+Role:Reviewer
+
+Personal Contribution
+1.Reviewed the C source code and packaging pricing logic.
+2.Reviewed the ccalculation of the editing fee and total amount payable.
+3.Verified test row 6 against the expected program output.
+4.Checked the accuracy of the generated payment slip.
+
+Files Reviewed
+.src/cw1_30.c
+.tests/test-cases.txt
+.tests/test_row_6.png
+
+Assigned Tests: Row 6
+
+Coverage type: Photography(1)
+Coverage duration:4 hours
+Package price: UGX 700,000
+Editing fee: UGX 150,000
+Expected total: UGX 850,000
+Actual total: UGX 850,000
+Test result: PASS
+Date: 28 December 2026
