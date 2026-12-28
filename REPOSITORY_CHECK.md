@@ -1,8 +1,9 @@
-Repository Check
-Checked by: Mohammed Malik
+# Repository Check
+Checked by: Mohammed Kasumba
+
 Status: In Progress
 
-To Verify
+## To Verify
 - [ ] README.txt - all 12 members, no TBC roles
 - [ ] Row 3 - Problem_Analysis.md is filled, not empty
 - [ ] Pseudocode file is present
@@ -12,5 +13,9 @@ To Verify
 - [ ] Every member has at least one commit
 - [ ] No empty or duplicate files
 
-Notes
-- Started checking. Waiting for Problem Analysis to be completed.
+## Notes
+- Main folders present: contributions, design, src, tests
+- Problem_Analysis.md present and updated
+- Contributors currently 6 out of 12 members - pending others
+- README final commit ID not yet filled
+- Still to check inside src, design, tests, contributions
