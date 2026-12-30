@@ -1,0 +1,16 @@
+
+ICT1202 COURSEWORK ONE
+GROUP G30 – CONTRIBUTION RECORD
+
+Name: Ambasize Shibah
+Registration Number: VU-BBC-2607-2620-DAY
+Assigned Role: Designer
+Assigned Section: Pseudocode – Row 2
+
+Contribution:
+Responsible for designing the pseudocode for the
+Event and Venue Hire system, outlining the logical
+steps and processes required by the program.
+
+Work completed:
+[Member to confirm the actual pseudocode work completed.]
