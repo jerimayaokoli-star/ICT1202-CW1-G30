@@ -1,0 +1,8 @@
+Name: YIGA HASSAN
+Rigistration: VU-BBC-2607-4932-DAY
+Role: Problem Analysis, Tester
+What i did:Wrote the problem Analysis for case 35 Event and Venue Hire and tested personal test row 7
+Test row , coverage 2 (video), hours 9
+Expected total:UGX 1,750,000
+Actual total: UGX 1,750,000
+Result: Pass
