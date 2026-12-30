@@ -1,0 +1,9 @@
+Name: TREASURE NYAKWERA
+Registration: VU-BCD-2607-1249-DAY
+Role: Documentation
+GitHub: treasurenyakwera-beep
+What I did: Helped with documentation for Case 35 Event and Venue Hire and tested personal test row 9.
+Test row: Row 9, coverage 4, hours 5
+Expected result: Rejected, invalid coverage, no total and no booking slip
+Actual result: Rejected, invalid coverage, no total and no booking slip
+Result: Pass
