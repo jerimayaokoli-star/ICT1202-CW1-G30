@@ -1,0 +1,8 @@
+Name: MOHAMMED KASUMBA
+Registration: VU-BBC-2607-4001-DAY
+Role: Repository checker
+What I did: Checked the repository structure and files in REPOSITORY_CHECK.md and verified personal test row 3.
+Test row: Row 3, coverage 3 (Both), hours 6
+Expected total: UGX 1,650,000
+Actual total: UGX 1,650,000
+Result: Pass
