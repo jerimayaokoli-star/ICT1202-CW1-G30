@@ -1,0 +1,7 @@
+Name: SAMBA NICHOLAS
+Registration number: VU-BSF-2607-2149-DAY
+Role: Reviewer, Problem analysis
+What I did: Weote the Problem_Analysis.md for Case 35 Event and Venue hire and also reviewed the pricing rules.
+Test row: Row 8, coverage 1(photography), hours 0
+Expected results: Rejected, invalid hours, no total and no booking slip
+Result: Pass
