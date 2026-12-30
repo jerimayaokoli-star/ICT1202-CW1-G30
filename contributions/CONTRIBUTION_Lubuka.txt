@@ -1,0 +1,17 @@
+
+ICT1202 COURSEWORK ONE
+GROUP G30 – CONTRIBUTION RECORD
+
+Name: Lubuka Najjibu
+Registration Number: VU-BCD-2607-2647-DAY
+Assigned Role: Tester
+Assigned Section: Row 0
+
+Contribution:
+Responsible for testing the Event and Venue Hire
+program to identify errors and check whether the
+program functions according to the requirements.
+
+Work completed:
+[Member to confirm the actual testing performed.]
+Was inactive 
